@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #101010; color: #f5f5f5; font-family: Arial, Helvetica, sans-serif; }
+.movie-row { display: flex; gap: 16px; overflow-x: auto; padding: 4px 2px 18px; scrollbar-width: thin; }
+.movie-card { flex: 0 0 145px; min-width: 145px; }
+.poster-wrap { position: relative; height: 218px; overflow: hidden; border-radius: 8px; background: #272727; }
+.poster-fallback { display:grid; place-items:center; height:100%; padding:12px; text-align:center; color:#aaa; }
+@media(min-width:768px){.movie-card{flex-basis:180px;min-width:180px}.poster-wrap{height:270px}}
